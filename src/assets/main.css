@@ -1,0 +1,20 @@
+:root {
+  --ciano: #b8fcfb;
+  --amarelo: #ffc343;
+  --amarelo-claro: #ffdb85;
+  --marrom: #5a1500;
+  --cinza: #5f6368;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Ubuntu', sans-serif;
+  color: var(--marrom);
+  background: #fff;
+}
+
+a { color: inherit; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--marrom); outline-offset: 2px; }
